@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./Vault_Vice_Loop.gif" width="260" alt="Vault Vice — animated mascot" />
+<img src="./Vault_Vice_Loop_Transparente.gif " width="260" alt="Vault Vice — animated mascot" />
 
 # JACK O' DRAMA
 
