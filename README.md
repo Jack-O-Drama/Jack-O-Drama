@@ -6,7 +6,7 @@
 
 <p><img src="./Section_About.png" width="100%" alt="About me" /></p>
 
-<img src="./Vault_Vice_Loop_Transparente.gif" align="right" width="235" alt="Vault Vice — animated mascot" />
+<img src="./Vault_Vice_Loop.gif" align="right" width="235" alt="Vault Vice — animated mascot" />
 
 <p>Hey, I’m Jack. I develop <strong>adult-oriented mods</strong> and modding tools for Bethesda games, mainly <strong>Fallout 4</strong>.</p>
 
